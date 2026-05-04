@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sylvadata · Diagnóstico Nivel 3 (avanzado)</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --verde: #1A6B4A;
+            --verde-l: #E8F4EE;
+            --verde-m: #2D8C63;
+            --acento: #C85A1A;
+            --carbon: #1E1E1E;
+            --gris: #6B7280;
+            --gris-l: #F4F5F6;
+            --borde: #D1D5DB;
+            --blanco: #FFFFFF;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background: #FAFAF8;
+            color: var(--carbon);
+            line-height: 1.6;
+            padding: 2rem 1rem;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: var(--blanco);
+            border-radius: 1.5rem;
+            box-shadow: 0 20px 35px -12px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        header {
+            background: var(--carbon);
+            padding: 1rem 2rem;
+            text-align: center;
+        }
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.1rem;
+            color: #E8F4EE;
+        }
+        .nivel-badge {
+            display: inline-block;
+            background: var(--acento);
+            color: white;
+            font-size: 0.7rem;
+            font-weight: 600;
+            padding: 2px 10px;
+            border-radius: 20px;
+            margin-top: 5px;
+        }
+        .main-content { padding: 2rem; }
+        .form-group { margin-bottom: 1rem; }
+        label { font-weight: 600; display: block; margin-bottom: 0.25rem; font-size: 0.85rem; }
+        input, textarea {
+            width: 100%;
+            padding: 0.65rem;
+            border: 1px solid var(--borde);
+            border-radius: 0.75rem;
+            font-size: 0.9rem;
+            font-family: inherit;
+        }
+        textarea { min-height: 120px; resize: vertical; }
+        button {
+            background: var(--verde);
+            color: white;
+            border: none;
+            padding: 0.7rem 1.5rem;
+            border-radius: 2rem;
+            font-weight: 600;
+            cursor: pointer;
+            font-size: 0.9rem;
+            width: 100%;
+            margin-top: 0.5rem;
+        }
+        .footer { text-align: center; padding: 1rem; font-size: 0.7rem; color: var(--gris); border-top: 1px solid var(--borde); }
+        .success-box { background: var(--verde-l); border: 1px solid var(--verde); border-radius: 0.75rem; padding: 1rem; margin-top: 1rem; text-align: center; }
+        .hidden { display: none; }
+        .info-box { background: #F4F5F6; padding: 0.8rem; border-radius: 0.5rem; margin-bottom: 1rem; font-size: 0.85rem; }
+        .info-box summary { font-weight: 600; cursor: pointer; color: var(--verde); }
+        .info-box ul { margin-left: 1.5rem; margin-top: 0.5rem; margin-bottom: 0.5rem; }
+        .contact-info {
+            background: var(--verde-l);
+            padding: 0.8rem;
+            border-radius: 0.75rem;
+            margin-top: 1rem;
+            margin-bottom: 1rem;
+            text-align: center;
+            font-size: 0.85rem;
+        }
+        .contact-info a {
+            color: var(--verde);
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .btn-wa { display: inline-block; background: #25D366; color: white; padding: 0.3rem 0.8rem; border-radius: 2rem; text-decoration: none; font-size: 0.8rem; margin-top: 0.3rem; }
+        .btn-cal { display: inline-block; background: var(--acento); color: white; padding: 0.3rem 0.8rem; border-radius: 2rem; text-decoration: none; font-size: 0.8rem; margin-top: 0.3rem; }
+        textarea.large { min-height: 150px; }
+        .docs-checkbox { display: block; margin: 0.5rem 0; }
+        .docs-checkbox label { display: inline; font-weight: normal; margin-left: 0.5rem; }
+        .docs-group { margin-top: 0.8rem; max-height: 300px; overflow-y: auto; padding-right: 0.5rem; }
+    </style>
+</head>
+<body>
+<div class="container">
+    <header>
+        <div class="logo">Sylvadata · De la pregunta a la decisión</div>
+        <div class="nivel-badge">Nivel 3 · Diagnóstico avanzado (datos + documentos)</div>
+    </header>
+    <div class="main-content">
+        <p>📋 <strong>Nivel 3: diagnóstico avanzado.</strong> Pega los datos que tengas y marca los documentos que puedes adjuntar (no es obligatorio tenerlos todos).</p>
+
+        <!-- DESPLEGABLE DE DATOS -->
+        <details class="info-box">
+            <summary>📊 ¿Qué datos puedes incluir? (copia y pega los que tengas)</summary>
+            <ul>
+                <li><strong>🌐 Web / Google Analytics:</strong> visitas, usuarios, páginas vistas, tasa de rebote, tiempo de sesión, procedencia del tráfico, conversiones...</li>
+                <li><strong>📱 Redes sociales:</strong> seguidores (totales y nuevos), alcance, impresiones, interacciones, engagement rate, clics...</li>
+                <li><strong>✉️ Email / Newsletter:</strong> número de suscriptores, tasa de apertura, clics, conversiones, bajas...</li>
+                <li><strong>💰 Donaciones / captación:</strong> número de donantes (nuevos y recurrentes), importe medio, recaudación total, coste por donante...</li>
+                <li><strong>📢 Medios digitales / publicidad:</strong> inversión, impresiones, clics, CTR, CPC, conversiones, ROI...</li>
+                <li><strong>📰 Cobertura en medios:</strong> número de impactos, noticias, entrevistas, menciones...</li>
+                <li><strong>🤝 Marketing de influencers / colaboraciones:</strong> número de colaboraciones, alcance, engagement...</li>
+                <li><strong>🎟️ Eventos:</strong> asistentes, inscripciones, satisfacción, donaciones generadas...</li>
+                <li><strong>📇 CRM / base de datos:</strong> número de contactos, segmentación, antigüedad...</li>
+                <li><strong>🎯 Lead scoring:</strong> leads calificados, fuente, conversión...</li>
+                <li><strong>📊 Encuestas de satisfacción:</strong> tasa de respuesta, NPS, puntuación media...</li>
+                <li><strong>🙋 Voluntariado:</strong> número de voluntarios, horas, retención...</li>
+                <li><strong>📌 Otros:</strong> cualquier otro dato relevante.</li>
+            </ul>
+            <p><em>⚠️ No pasa nada si no tienes todos. Copia y pega solo los que tengas.</em></p>
+        </details>
+
+        <!-- DESPLEGABLE DE DOCUMENTOS (CHECKLIST AMPLIADO) -->
+        <details class="info-box">
+            <summary>📄 ¿Qué documentos estratégicos puedes adjuntar? (marca los que tengas)</summary>
+            <div class="docs-group">
+                <div class="docs-checkbox"><input type="checkbox" id="doc_plan" value="Plan de comunicación"> <label for="doc_plan">📋 Plan de comunicación</label></div>
+                <div class="docs-checkbox"><input type="checkbox" id="doc_propuesta" value="Propuesta de valor"> <label for="doc_propuesta">💡 Propuesta de valor</label></div>
+                <div class="docs-checkbox"><input type="checkbox" id="doc_narrativa" value="Narrativa institucional"> <label for="doc_narrativa">📖 Narrativa institucional</label></div>
+                <div class="docs-checkbox"><input type="checkbox" id="doc_calendario" value="Calendario de campañas"> <label for="doc_calendario">📅 Calendario de campañas</label></div>
+                <div class="docs-checkbox"><input type="checkbox" id="doc_historico" value="Histórico de captación"> <label for="doc_historico">📈 Histórico de captación</label></div>
+                <div class="docs-checkbox"><input type="checkbox" id="doc_base" value="Base de donantes"> <label for="doc_base">👥 Base de donantes</label></div>
+                <div class="docs-checkbox"><input type="checkbox" id="doc_identidad" value="Identidad narrativa"> <label for="doc_identidad">🎭 Identidad narrativa</label></div>
+                <div class="docs-checkbox"><input type="checkbox" id="doc_estrategia" value="Estrategia de contenidos"> <label for="doc_estrategia">📝 Estrategia de contenidos</label></div>
+                <div class="docs-checkbox"><input type="checkbox" id="doc_fundraising" value="Plan de fundraising"> <label for="doc_fundraising">💰 Plan de fundraising</label></div>
+                <div class="docs-checkbox"><input type="checkbox" id="doc_impacto" value="Informe de impacto anterior"> <label for="doc_impacto">📊 Informe de impacto anterior</label></div>
+                <div class="docs-checkbox"><input type="checkbox" id="doc_dafo" value="Análisis DAFO/DOCA"> <label for="doc_dafo">🔍 Análisis DAFO/DOCA</label></div>
+                <div class="docs-checkbox"><input type="checkbox" id="doc_marca" value="Manual de marca / branding"> <label for="doc_marca">🎨 Manual de marca / branding</label></div>
+                <div class="docs-checkbox"><input type="checkbox" id="doc_redes" value="Política de redes sociales"> <label for="doc_redes">📱 Política de redes sociales</label></div>
+                <div class="docs-checkbox"><input type="checkbox" id="doc_etica" value="Código ético / de conducta"> <label for="doc_etica">⚖️ Código ético / de conducta</label></div>
+                <div class="docs-checkbox"><input type="checkbox" id="doc_memoria" value="Memoria anual / sostenibilidad"> <label for="doc_memoria">📘 Memoria anual / sostenibilidad</label></div>
+                <div class="docs-checkbox"><input type="checkbox" id="doc_benchmark" value="Análisis de competencia / benchmark"> <label for="doc_benchmark">🏆 Análisis de competencia / benchmark</label></div>
+                <div class="docs-checkbox"><input type="checkbox" id="doc_clima" value="Plan de acción climática"> <label for="doc_clima">🌍 Plan de acción climática</label></div>
+            </div>
+            <div class="form-group" style="margin-top: 0.8rem;">
+                <label>📎 Otros documentos (especificar)</label>
+                <input type="text" id="otros_docs" placeholder="Ej. Estudio de público, auditoría de comunicación...">
+            </div>
+            <p style="margin-top: 0.8rem;"><em>⚠️ No pasa nada si no tienes todos. Adjunta los que tengas en el email.</em></p>
+        </details>
+
+        <div id="formContainer">
+            <div class="form-group"><label>📛 Nombre de la organización</label><input type="text" id="org" placeholder="Ej. Federación X"></div>
+            <div class="form-group"><label>📧 Tu email</label><input type="email" id="email" placeholder="ejemplo@ong.org"></div>
+            <div class="form-group"><label>📊 Datos (copia y pega lo que tengas)</label><textarea id="datos" class="large" placeholder="Ej. WEB: 222.774 visitas (-62%). Instagram: +10,7% seguidores..."></textarea></div>
+            <div class="form-group"><label>⚡ ¿Qué decisión necesita tomar dirección?</label><textarea id="decision" placeholder="Ej. Aprobar inversión en Meta Ads"></textarea></div>
+            
+            <div class="contact-info">
+                📧 <strong>Email:</strong> <a href="mailto:amarantanews@gmail.com">amarantanews@gmail.com</a> &nbsp;|&nbsp;
+                📞 <strong>WhatsApp:</strong> <a href="https://wa.me/34630928698">+34 630 928 698</a> &nbsp;|&nbsp;
+                📅 <strong>Calendly:</strong> <a href="https://calendly.com/amarantanews">calendly.com/amarantanews</a>
+            </div>
+
+            <button id="downloadBtn">📥 Descargar respuestas</button>
+        </div>
+
+        <div id="resultBox" class="success-box hidden">
+            <h3>✅ ¡Gracias por completar el diagnóstico!</h3>
+            <p>Se ha descargado un archivo <strong>diagnostico_nivel3.txt</strong> con tus respuestas.</p>
+            <div>
+                <p><strong>📧 Adjúntalo a:</strong> <a href="mailto:amarantanews@gmail.com">amarantanews@gmail.com</a></p>
+                <p><strong>📞 WhatsApp:</strong> <a href="https://wa.me/34630928698">+34 630 928 698</a><br>
+                <a href="https://wa.me/34630928698?text=Hola%20Amaranta,%20he%20completado%20el%20diagnóstico%20Nivel%203" class="btn-wa" target="_blank">📱 Enviar WhatsApp</a></p>
+                <p><strong>📅 Calendly:</strong> <a href="https://calendly.com/amarantanews">calendly.com/amarantanews</a></p>
+            </div>
+            <p>Si el archivo no se descarga, <a href="#" id="manualDownloadLink">haz clic aquí</a>.</p>
+        </div>
+    </div>
+    <div class="footer">Una herramienta de Amaranta Martín · Comunicación estratégica + IA</div>
+</div>
+
+<script>
+    function generarContenido() {
+        const org = document.getElementById('org').value.trim();
+        const email = document.getElementById('email').value.trim();
+        const datos = document.getElementById('datos').value.trim();
+        const decision = document.getElementById('decision').value.trim();
+        if(!org || !email || !datos || !decision) { alert("⚠️ Completa los campos obligatorios: organización, email, datos y decisión."); return null; }
+        
+        // Recoger documentos seleccionados
+        const docs = [];
+        if(document.getElementById('doc_plan').checked) docs.push("Plan de comunicación");
+        if(document.getElementById('doc_propuesta').checked) docs.push("Propuesta de valor");
+        if(document.getElementById('doc_narrativa').checked) docs.push("Narrativa institucional");
+        if(document.getElementById('doc_calendario').checked) docs.push("Calendario de campañas");
+        if(document.getElementById('doc_historico').checked) docs.push("Histórico de captación");
+        if(document.getElementById('doc_base').checked) docs.push("Base de donantes");
+        if(document.getElementById('doc_identidad').checked) docs.push("Identidad narrativa");
+        if(document.getElementById('doc_estrategia').checked) docs.push("Estrategia de contenidos");
+        if(document.getElementById('doc_fundraising').checked) docs.push("Plan de fundraising");
+        if(document.getElementById('doc_impacto').checked) docs.push("Informe de impacto anterior");
+        if(document.getElementById('doc_dafo').checked) docs.push("Análisis DAFO/DOCA");
+        if(document.getElementById('doc_marca').checked) docs.push("Manual de marca / branding");
+        if(document.getElementById('doc_redes').checked) docs.push("Política de redes sociales");
+        if(document.getElementById('doc_etica').checked) docs.push("Código ético / de conducta");
+        if(document.getElementById('doc_memoria').checked) docs.push("Memoria anual / sostenibilidad");
+        if(document.getElementById('doc_benchmark').checked) docs.push("Análisis de competencia / benchmark");
+        if(document.getElementById('doc_clima').checked) docs.push("Plan de acción climática");
+        
+        const otros = document.getElementById('otros_docs').value.trim();
+        
+        let contenido = "=== DIAGNÓSTICO SYLVADATA · NIVEL 3 ===\n\n";
+        contenido += `Organización: ${org}\nEmail: ${email}\n\n`;
+        contenido += `DOCUMENTOS QUE ADJUNTARÁ (marcados en el formulario):\n`;
+        if(docs.length > 0) contenido += docs.map(d => `- ${d}`).join('\n');
+        else contenido += "- No se ha marcado ningún documento de la lista\n";
+        if(otros) contenido += `- Otros: ${otros}\n`;
+        contenido += `\nDATOS COMPLETOS:\n${datos}\n\n`;
+        contenido += `DECISIÓN A TOMAR:\n${decision}\n`;
+        return contenido;
+    }
+    function descargar(contenido, filename) {
+        const blob = new Blob([contenido], {type: "text/plain;charset=utf-8"});
+        const link = document.createElement('a');
+        const url = URL.createObjectURL(blob);
+        link.href = url;
+        link.download = filename;
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+        URL.revokeObjectURL(url);
+    }
+    document.getElementById('downloadBtn').onclick = () => {
+        const contenido = generarContenido();
+        if(contenido) {
+            descargar(contenido, "diagnostico_nivel3.txt");
+            document.getElementById('formContainer').classList.add('hidden');
+            document.getElementById('resultBox').classList.remove('hidden');
+        }
+    };
+    document.getElementById('manualDownloadLink').onclick = (e) => {
+        e.preventDefault();
+        const contenido = generarContenido();
+        if(contenido) descargar(contenido, "diagnostico_nivel3.txt");
+    };
+</script>
+</body>
+</html>
